@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIPTIX</title>
+    <link rel="stylesheet" href="stylepraktikum.css">
+</head>
+
+<body>
+    <header>
+        <h1> PEMESANAN TIKET MASUK</h1>
+        <P>Pesan tiket wisata dengan cepat dan praktis</P>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+
+            <img class="gambar-wisata"
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+
+        </div>
+
+        <div class="form">
+
+            <h2> Form Pemesanan Tiket</h2>
+
+            <label> Nama Pengunjung</label>
+            <input type="text" id="nama" placeholder="Masukkan Nama">
+
+            <label>Jenis Tiket</label>
+            <select id="jenis">
+                <option value="35000"> Tiket Anak - Rp25.000</option>
+                <option value="45000"> Tiket Dewasa - Rp45.000</option>
+                <option value="85000"> Paket Weekday - Rp85.000</option>
+            </select>
+
+            <label>Pilih Hari Kunjungan</label>
+            <select id="hari">
+                <option value="weekday">Weekday</option>
+                <option value="weekend">Weekend</option>
+            </select>
+
+            <label> Jumlah Tiket</label>
+            <input type="number" id="jumlah" value="1">
+
+            <button onclick="beliTiket()">Beli Tiket</button>
+
+        </div>
+    </div>
+
+    <div id="hasil"></div>
+
+    <script src="javapraktikum.js"></script>
+    
+</body>
+</html>

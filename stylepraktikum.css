@@ -1,0 +1,92 @@
+body{
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(120deg,#4facfe,#00f2fe);
+}
+
+header{
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+}
+
+.card{
+    background: white;
+    width: 330px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.gambar-wisata{
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.card h2{
+    text-align: center;
+}
+
+input,select{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: #2c7be5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #1a5fd0;
+}
+
+/* Desain tiket */
+.tiket{
+    margin: 30px auto;
+    width: 360px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    overflow: hidden;
+}
+
+.tiket-header{
+    background: #2c7be5;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.tiket-body{
+    padding: 20px;
+    line-height: 1.8;
+}
+
+.tiket-footer{
+    background: #f2f2f2;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+.tiket img{
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
